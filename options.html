@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Secure Chrome Profile Lock Settings</h1>
+
+  <section id="password-section">
+    <h2>Set/Change Master Password</h2>
+    <label>Old Password (for change):</label>
+    <input type="password" id="old-password">
+    <label>New Password:</label>
+    <input type="password" id="new-password">
+    <label>Confirm New Password:</label>
+    <input type="password" id="confirm-password">
+    <button id="save-password">Save Password</button>
+    <p id="password-error" class="error-message" style="display:none;"></p>
+  </section>
+
+  <section>
+    <h2>Lock Timeout (seconds)</h2>
+    <input type="number" id="lock-timeout" min="60">
+    <button id="save-timeout">Save</button>
+  </section>
+
+  <section>
+    <h2>Require Password on Startup</h2>
+    <input type="checkbox" id="require-startup">
+    <button id="save-startup">Save</button>
+  </section>
+
+  <script src="options.js"></script>
+</body>
+</html>

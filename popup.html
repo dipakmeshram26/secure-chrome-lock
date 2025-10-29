@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secure Lock</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { width: 200px; padding: 10px; }
+  </style>
+</head>
+<body>
+  <div style="padding: 10px; width: 200px; font-family: sans-serif; text-align: center;">
+    <h3 style="margin: 0 0 10px;">Secure Lock</h3>
+    <p id="status" style="margin: 10px 0; font-weight: bold;">Loading...</p>
+    <button id="lock-button" style="display:none; width:100%; padding:8px; margin-top:5px;">Lock Now</button>
+    <p id="warning" style="display:none; color:red; font-size:12px; margin-top:10px;">
+      Warning: Cannot lock internal pages.
+    </p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

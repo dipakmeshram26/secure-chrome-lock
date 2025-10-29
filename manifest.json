@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Secure Chrome Profile Lock",
+  "version": "1.0",
+  "description": "Locks browser tabs with a password on startup and idle.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "idle",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
